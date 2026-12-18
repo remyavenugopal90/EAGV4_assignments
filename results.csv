@@ -1,21 +1,37 @@
 task,model,model_id,run,success,first_try_valid,final_valid,attempts,latency_ms,ttft_ms,input_tokens,output_tokens,cost_usd,notes
-"t01-clean-card","Gemini Flash","gemini-3.8-flash","1","true","true","true","1","178910","178121","611","165","0.001077",""
-"t01-clean-card","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Claude error 400: `temperature` is deprecated for this model.."
-"t02-blog-story","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t02-blog-story","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t03-no-servings","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t03-no-servings","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t04-hours-and-minutes","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t04-hours-and-minutes","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t05-metric-indian","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t05-metric-indian","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t06-servings-range","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t06-servings-range","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t07-two-components","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t07-two-components","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t08-paragraph-steps","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t08-paragraph-steps","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t09-not-a-recipe","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t09-not-a-recipe","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t10-recipe-index","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
-"t10-recipe-index","Claude Haiku","claude-haiku-5-5","1","false","false","false","1","0","","0","0","0.000000","Failed to fetch"
+"t01-clean-card","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","2688","","0","0","0.000000","Gemini error 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.."
+"t01-clean-card","Claude Haiku","claude-haiku-5-5","1","true","true","true","1","1540","919","995","275","0.000237",""
+"t02-blog-story","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","92155","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h22m55.06451474s.."
+"t02-blog-story","Claude Haiku","claude-haiku-5-5","1","true","false","true","2","4439","1539","3198","981","0.000810",""
+"t03-no-servings","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","130","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h22m50.501279486s.."
+"t03-no-servings","Claude Haiku","claude-haiku-5-5","1","true","false","true","2","2498","648","2164","484","0.000458",""
+"t04-hours-and-minutes","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","130","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h22m47.87799581s.."
+"t04-hours-and-minutes","Claude Haiku","claude-haiku-5-5","1","true","true","true","1","1306","579","937","282","0.000235",""
+"t05-metric-indian","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","120","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h22m46.43931704s.."
+"t05-metric-indian","Claude Haiku","claude-haiku-5-5","1","true","true","true","1","1469","581","1011","348","0.000275",""
+"t06-servings-range","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","921","","0","0","0.000000","Gemini error 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.."
+"t06-servings-range","Claude Haiku","claude-haiku-5-5","1","true","false","true","2","4775","1382","2436","1078","0.000783",""
+"t07-two-components","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","92190","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h21m7.130577012s.."
+"t07-two-components","Claude Haiku","claude-haiku-5-5","1","true","true","true","1","1618","842","925","289","0.000237",""
+"t08-paragraph-steps","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","122","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h21m5.344902085s.."
+"t08-paragraph-steps","Claude Haiku","claude-haiku-5-5","1","true","false","true","2","5706","1777","2640","1416","0.000972",""
+"t09-not-a-recipe","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","111","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h20m59.516315305s.."
+"t09-not-a-recipe","Claude Haiku","claude-haiku-5-5","1","true","false","true","2","2438","569","2434","465","0.000476",""
+"t10-recipe-index","Gemini Flash","gemini-3.8-flash","1","false","false","false","1","120","","0","0","0.000000","Gemini error 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 15h20m56.964386629s.."
+"t10-recipe-index","Claude Haiku","claude-haiku-5-5","1","true","false","true","2","2937","798","2382","508","0.000492",""

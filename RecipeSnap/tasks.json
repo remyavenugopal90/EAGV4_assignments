@@ -1,0 +1,198 @@
+{
+  "description": "RecipeSnap baseline task set. Each task is the visible text of a web page. A run succeeds when the reply is schema-valid (after at most one retry) and every check in `expect` passes.",
+  "tasks": [
+    {
+      "id": "t01-clean-card",
+      "kind": "clean recipe card",
+      "title": "Classic Pancakes | Morning Kitchen",
+      "text": "Morning Kitchen\nHome  Recipes  Breakfast\nClassic Pancakes\nFluffy weekend pancakes.\nPrep Time: 10 mins  Cook Time: 15 mins  Total Time: 25 mins\nServings: 4\nIngredients\n1 1/2 cups all-purpose flour\n3 1/2 teaspoons baking powder\n1 tablespoon sugar\n1/4 teaspoon salt\n1 1/4 cups milk\n1 egg\n3 tablespoons butter, melted\nInstructions\n1. Whisk the flour, baking powder, sugar and salt in a large bowl.\n2. Make a well in the centre and pour in the milk, egg and melted butter; mix until smooth.\n3. Heat a lightly oiled pan over medium-high heat.\n4. Pour 1/4 cup of batter per pancake and cook until bubbles form, then flip and brown the other side.\nNutrition: 220 kcal per serving\nSubscribe to our newsletter",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "pancake",
+        "servings": 4,
+        "prep_minutes": 10,
+        "cook_minutes": 15,
+        "total_minutes": 25,
+        "ingredients": [
+          7,
+          7
+        ],
+        "steps": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "t02-blog-story",
+      "kind": "long blog story before the recipe",
+      "title": "My Grandmother's Lemon Bars (and a Summer in Kerala) - The Wandering Spoon",
+      "text": "The Wandering Spoon\nPosted June 3 by Anu · 14 comments\nThis post may contain affiliate links.\nEvery summer we drove down to my grandmother's house, where the jackfruit tree leaned over the well and the kitchen always smelled of cardamom. She never wrote anything down. When I finally sat next to her with a notebook, she laughed and told me to watch her hands instead. It took me three summers to get these lemon bars right, and I burned the first batch so badly the neighbours came to check on us. The trick, she said, is a crust that is baked until golden before the filling ever touches it. I have tested this version eleven times in my own oven.\nWhy you'll love these lemon bars\nThey are tangy, buttery and need only six ingredients.\nJump to Recipe\nADVERTISEMENT\nGrandma's Lemon Bars\nYield: 16 bars\nPrep: 20 minutes | Bake: 45 minutes\nFor the crust\n1 cup butter, softened\n1/2 cup white sugar\n2 cups all-purpose flour\nFor the filling\n4 eggs\n1 1/2 cups white sugar\n1/4 cup all-purpose flour\n2 lemons, juiced\nMethod\nHeat the oven to 175°C (350°F).\nBlend the softened butter, 1/2 cup sugar and 2 cups flour; press into an ungreased 23x33 cm pan.\nBake the crust for 15 to 20 minutes, until firm and golden.\nWhisk the eggs, 1 1/2 cups sugar, 1/4 cup flour and lemon juice; pour over the baked crust.\nBake for another 20 minutes; the bars will firm up as they cool. Cut into squares.\nDid you make this? Leave a comment below!\nRelated: Mango Lassi Popsicles · Coconut Ladoo",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "lemon bar",
+        "servings": 16,
+        "prep_minutes": 20,
+        "cook_minutes": 45,
+        "ingredients": [
+          7,
+          9
+        ],
+        "steps": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "t03-no-servings",
+      "kind": "servings and times not listed",
+      "title": "Quick vinaigrette",
+      "text": "Quick House Vinaigrette\nShake this up in a jar and keep it in the fridge for a week.\nWhat you need:\n- 3 tbsp extra virgin olive oil\n- 1 tbsp red wine vinegar\n- 1 tsp Dijon mustard\n- 1 small garlic clove, grated\n- salt and pepper to taste\nHow to make it:\nPut everything in a clean jam jar.\nClose the lid tightly and shake hard for 20 seconds.\nTaste and adjust the seasoning.",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "vinaigrette",
+        "servings": null,
+        "prep_minutes": null,
+        "cook_minutes": null,
+        "total_minutes": null,
+        "ingredients": [
+          5,
+          5
+        ],
+        "steps": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "id": "t04-hours-and-minutes",
+      "kind": "times written as hours",
+      "title": "Slow-Cooker Beef Chili",
+      "text": "Slow-Cooker Beef Chili\nSERVES 6 | PREP 25 MIN | COOK 8 HRS | TOTAL 8 HRS 25 MIN\nINGREDIENTS\n2 lb ground beef\n1 large onion, diced\n3 cloves garlic, minced\n2 (15 oz) cans kidney beans, drained\n1 (28 oz) can crushed tomatoes\n2 tablespoons chili powder\n1 teaspoon ground cumin\n1 teaspoon salt\nDIRECTIONS\nBrown the beef with the onion in a large skillet; drain the fat.\nStir in the garlic for 1 minute.\nTransfer to the slow cooker and add the beans, tomatoes and spices.\nCover and cook on LOW for 8 hours.\nServe topped with cheese and sour cream.",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "chili",
+        "servings": 6,
+        "prep_minutes": 25,
+        "cook_minutes": 480,
+        "total_minutes": 505,
+        "ingredients": [
+          8,
+          8
+        ],
+        "steps": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "t05-metric-indian",
+      "kind": "metric units, Indian dish",
+      "title": "Chana Masala – Spice Route",
+      "text": "Spice Route » Curries » Chana Masala\nChana Masala (Chickpea Curry)\nServes 4 · Ready in 40 minutes (prep 10, cook 30)\nIngredients\n2 tbsp oil\n1 tsp cumin seeds\n1 onion (150 g), finely chopped\n1 tbsp ginger-garlic paste\n2 tomatoes (200 g), pureed\n1 1/2 tsp chana masala powder\n1/2 tsp turmeric\n480 g cooked chickpeas\n250 ml water\nSalt to taste\nA handful of coriander leaves\nSteps\nHeat the oil and let the cumin seeds splutter.\nFry the onion until golden, about 8 minutes, then add the ginger-garlic paste.\nAdd the tomato puree and spices; cook until the oil separates.\nAdd the chickpeas, water and salt; simmer for 15 minutes, mashing a few chickpeas to thicken.\nGarnish with coriander and serve with rice or bhature.\n★★★★★ 4.8 from 212 votes",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "chana masala",
+        "servings": 4,
+        "prep_minutes": 10,
+        "cook_minutes": 30,
+        "total_minutes": 40,
+        "ingredients": [
+          11,
+          11
+        ],
+        "steps": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "t06-servings-range",
+      "kind": "servings given as a range",
+      "title": "Roasted Tomato Soup",
+      "text": "Roasted Tomato Soup\nMakes 4 to 6 servings\nActive time: 15 minutes. Roasting and simmering: 1 hour.\n1.2 kg ripe tomatoes, halved\n1 red onion, quartered\n6 garlic cloves, unpeeled\n3 tablespoons olive oil\n750 ml vegetable stock\n1 teaspoon sugar\nFresh basil to serve\n1. Roast the tomatoes, onion and garlic with the oil at 200°C for 40 minutes.\n2. Squeeze the garlic out of its skins into a pot and add the roasted vegetables, stock and sugar.\n3. Simmer for 20 minutes, then blend until smooth.\n4. Season and serve with torn basil.",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "tomato soup",
+        "servings_in": [
+          4,
+          5,
+          6
+        ],
+        "prep_minutes": 15,
+        "cook_minutes": 60,
+        "ingredients": [
+          7,
+          7
+        ],
+        "steps": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "t07-two-components",
+      "kind": "recipe with two sections",
+      "title": "Fish Tacos with Lime Crema",
+      "text": "Fish Tacos with Lime Crema\nServings: 3 · Prep 20 min · Cook 10 min\nFor the fish\n500 g white fish fillets\n1 tsp smoked paprika\n1/2 tsp garlic powder\n1 tbsp oil\nFor the lime crema\n1/2 cup sour cream\n1 lime, zested and juiced\nPinch of salt\nTo serve\n6 small corn tortillas\n2 cups shredded cabbage\nInstructions\nFor the crema: stir the sour cream, lime zest, lime juice and salt together. Chill.\nRub the fish with paprika and garlic powder.\nPan-fry the fish in the oil for 3 to 4 minutes per side, then flake it.\nWarm the tortillas, fill with cabbage and fish, and drizzle with crema.",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "fish taco",
+        "servings": 3,
+        "prep_minutes": 20,
+        "cook_minutes": 10,
+        "total_minutes": 30,
+        "ingredients": [
+          9,
+          9
+        ],
+        "steps": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "t08-paragraph-steps",
+      "kind": "instructions written as one paragraph",
+      "title": "No-knead bread",
+      "text": "Easy No-Knead Bread\nOne loaf (about 8 slices). Rise: 12 to 18 hours. Bake: 45 minutes.\n3 cups bread flour, 1 1/2 tsp salt, 1/4 tsp instant yeast, 1 1/2 cups warm water.\nMix the flour, salt and yeast in a big bowl, then stir in the water until you have a shaggy dough. Cover and leave on the counter overnight, 12 to 18 hours, until bubbly. Put a lidded cast-iron pot in the oven and heat to 230°C. Tip the dough onto a floured surface and fold it over itself a few times into a ball. Drop it into the hot pot, cover, and bake for 30 minutes, then uncover and bake 15 more minutes until deep brown. Cool on a rack before slicing.",
+      "expect": {
+        "is_recipe": true,
+        "name_includes": "bread",
+        "cook_minutes": 45,
+        "ingredients": [
+          4,
+          4
+        ],
+        "steps": [
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "id": "t09-not-a-recipe",
+      "kind": "food article with no recipe",
+      "title": "The 10 Best Cast-Iron Pans of the Year",
+      "text": "Gear Reviews\nThe 10 Best Cast-Iron Pans of the Year\nWe cooked 300 eggs and 40 steaks to find out which skillets are worth your money.\n1. Best overall: a 12-inch skillet with a smooth cooking surface and a long helper handle.\n2. Best budget: a pre-seasoned 10-inch pan that costs less than a pizza.\n3. Best enameled: heavy, colourful and good for acidic sauces.\nHow we tested\nWe seared steaks, baked cornbread and fried eggs in each pan, then washed them 50 times.\nHow to care for cast iron\nDry it right away and rub in a thin layer of oil after each use.\nPrices were accurate at the time of publishing.",
+      "expect": {
+        "is_recipe": false
+      }
+    },
+    {
+      "id": "t10-recipe-index",
+      "kind": "list of recipes, not one recipe",
+      "title": "Dinner ideas - Weeknight Eats",
+      "text": "Weeknight Eats › Dinner\n25 Easy Dinner Ideas\nShowing 1–6 of 25\nOne-Pan Lemon Chicken · 35 min · ★ 4.7\nCreamy Mushroom Pasta · 25 min · ★ 4.5\nSheet-Pan Fajitas · 30 min · ★ 4.8\nThai Green Curry · 40 min · ★ 4.6\nVeggie Fried Rice · 20 min · ★ 4.4\nBlack Bean Burgers · 30 min · ★ 4.3\nLoad more\nFilter by: Vegetarian | Under 30 minutes | One pot",
+      "expect": {
+        "is_recipe": false
+      }
+    }
+  ]
+}

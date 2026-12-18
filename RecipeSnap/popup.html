@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RecipeSnap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <img src="icons/icon32.png" alt="" width="22" height="22">
+      <span>RecipeSnap</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="extract" role="tab" aria-selected="true">This page</button>
+      <button class="tab" data-tab="saved" role="tab" aria-selected="false">Saved <span id="saved-count" class="badge">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Extract view -->
+    <section id="view-extract" class="view active">
+      <div class="ai-bar">
+        <select id="ai-model" aria-label="Model"></select>
+        <button id="ai-run" class="btn ai-btn" title="Extract this page with the selected model">✨ Extract with AI</button>
+        <button id="ai-settings" class="btn ghost icon-btn" title="Settings: API keys, models, prices" aria-label="Settings">⚙</button>
+      </div>
+      <div id="ai-stream" class="ai-stream" hidden>
+        <div class="ai-stream-head"><span id="ai-stream-title"></span><span id="ai-stream-timer"></span></div>
+        <pre id="ai-stream-text"></pre>
+        <div id="ai-stream-note" class="ai-note"></div>
+      </div>
+      <div id="extract-status" class="status"></div>
+      <div id="extract-result"></div>
+    </section>
+
+    <!-- Saved view -->
+    <section id="view-saved" class="view">
+      <div id="saved-list-wrap">
+        <div class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="search" type="search" placeholder="Search by name or ingredient…" autocomplete="off">
+        </div>
+        <div id="saved-list"></div>
+      </div>
+      <div id="saved-detail" hidden></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="scaler.js"></script>
+  <script src="schema.js"></script>
+  <script src="llm.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

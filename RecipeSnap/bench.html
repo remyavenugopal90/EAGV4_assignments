@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RecipeSnap – model benchmark</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    body { width: auto; max-width: 980px; max-height: none; margin: 0 auto; padding: 24px; display: block; }
+    h1 { font-size: 20px; margin: 0 0 4px; }
+    h2 { font-size: 16px; margin: 22px 0 8px; }
+    .hint { color: var(--muted); font-size: 13px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 14px 0; }
+    .controls label { display: flex; gap: 6px; align-items: center; }
+    table { border-collapse: collapse; width: 100%; background: var(--surface); font-size: 13px; }
+    th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+    th { background: #faf5f0; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .pass { color: var(--herb); font-weight: 600; }
+    .fail { color: #b3261e; font-weight: 600; }
+    .live { background: #1f1b18; color: #f3ece6; border-radius: var(--radius); padding: 10px; }
+    .live pre { margin: 6px 0 0; max-height: 160px; overflow: auto; white-space: pre-wrap; font-size: 11px; font-family: ui-monospace, Consolas, monospace; }
+    .why { color: var(--muted); font-size: 12px; }
+    textarea { width: 100%; height: 170px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>RecipeSnap – model benchmark</h1>
+  <p class="hint">Runs the baseline task set (<code>tasks.json</code>) through the same streaming + validation + one-retry code the popup uses. API keys and prices come from Settings.</p>
+
+  <div class="controls">
+    <span id="model-boxes"></span>
+    <label>Runs per task <input id="runs" type="number" min="1" max="5" value="1" style="width:56px"></label>
+    <button id="run" class="btn primary">▶ Run benchmark</button>
+    <button id="stop" class="btn" disabled>■ Stop</button>
+    <span id="progress" class="hint"></span>
+  </div>
+
+  <div id="live" class="live" hidden><span id="live-title"></span><pre id="live-text"></pre></div>
+
+  <h2>Summary</h2>
+  <div id="summary"><p class="hint">No results yet.</p></div>
+
+  <h2>Results table (Markdown for your repository)</h2>
+  <textarea id="md" readonly></textarea>
+  <div class="controls">
+    <button id="copy" class="btn">⧉ Copy Markdown</button>
+    <button id="dl-md" class="btn">⬇ RESULTS.md</button>
+    <button id="dl-csv" class="btn">⬇ results.csv</button>
+  </div>
+
+  <h2>Per-task results</h2>
+  <div id="detail"></div>
+
+  <script src="schema.js"></script>
+  <script src="llm.js"></script>
+  <script src="bench.js"></script>
+</body>
+</html>

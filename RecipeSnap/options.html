@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RecipeSnap – AI settings</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    body { width: auto; max-width: 640px; margin: 0 auto; max-height: none; padding: 24px; display: block; }
+    h1 { font-size: 20px; margin: 0 0 4px; }
+    fieldset { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin: 16px 0; padding: 12px 16px; }
+    legend { font-weight: 700; padding: 0 6px; }
+    label { display: block; font-size: 13px; margin: 10px 0 4px; color: var(--muted); }
+    input { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); font: inherit; }
+    .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .hint { color: var(--muted); font-size: 12px; }
+    .bar { display: flex; gap: 8px; align-items: center; }
+  </style>
+</head>
+<body>
+  <h1>RecipeSnap – AI settings</h1>
+  <p class="hint">Keys are stored only in this browser (<code>chrome.storage.local</code>) and sent only to the provider they belong to.</p>
+
+  <fieldset>
+    <legend>API keys</legend>
+    <label for="geminiKey">Google Gemini API key (from aistudio.google.com)</label>
+    <input id="geminiKey" type="password" autocomplete="off" spellcheck="false">
+    <label for="anthropicKey">Anthropic API key (from platform.claude.com)</label>
+    <input id="anthropicKey" type="password" autocomplete="off" spellcheck="false">
+  </fieldset>
+
+  <fieldset id="models">
+    <legend>Models and prices (USD per 1M tokens)</legend>
+  </fieldset>
+
+  <div class="bar">
+    <button id="save" class="btn primary">Save</button>
+    <a class="btn" href="bench.html" target="_blank">Open benchmark ↗</a>
+    <span id="msg" class="hint"></span>
+  </div>
+
+  <script src="schema.js"></script>
+  <script src="llm.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RecipeSnap Agent</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="agent.css">
+</head>
+<body class="agent">
+  <header class="app-header">
+    <div class="brand"><img src="icons/icon32.png" alt="" width="22" height="22"><span>RecipeSnap Agent</span></div>
+    <div class="agent-top">
+      <select id="model" aria-label="Model"></select>
+      <button id="settings" class="btn ghost icon-btn" title="Settings" aria-label="Settings">⚙</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="chain" class="chain" aria-live="polite">
+      <div id="intro" class="intro">
+        <p>Give me a cooking task. I'll use tools to read recipes and do the maths, and show every step.</p>
+        <div class="examples">
+          <button class="chip">Scale the recipe on this page to 7 servings and tell me how many grams of flour and sugar I need.</button>
+          <button class="chip">I'm cooking my saved pancakes for 10 people and the lemon bars for 16. Make me one shopping list.</button>
+          <button class="chip">Which of my saved recipes use butter? If I make each one for 6 people, how many grams of butter is that in total?</button>
+        </div>
+        <p class="tools-line">Tools: <code>get_page_recipe</code> <code>search_saved_recipes</code> <code>scale_recipe</code> <code>convert_to_metric</code> <code>build_shopping_list</code></p>
+        <div class="intro-actions">
+          <button id="samples" class="btn">＋ Add 3 sample saved recipes</button>
+          <button id="allow" class="btn">Allow reading any recipe page</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="composer">
+    <div id="stats" class="stats"></div>
+    <form id="form">
+      <textarea id="query" rows="2" placeholder="e.g. Scale this recipe to 6 servings in grams" required></textarea>
+      <div class="composer-row">
+        <button type="button" id="new" class="btn ghost">New chat</button>
+        <button type="button" id="copy-log" class="btn ghost" disabled>⧉ Copy log</button>
+        <button type="button" id="dl-log" class="btn ghost" disabled>⬇ Log</button>
+        <button type="submit" id="send" class="btn primary">Run ▶</button>
+      </div>
+    </form>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="scaler.js"></script>
+  <script src="schema.js"></script>
+  <script src="llm.js"></script>
+  <script src="tools.js"></script>
+  <script src="agent.js"></script>
+  <script src="agent-panel.js"></script>
+</body>
+</html>

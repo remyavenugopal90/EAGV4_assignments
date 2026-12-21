@@ -18,6 +18,10 @@ Extract recipes from cooking websites in one click, scale servings, and keep a s
 - **Copy** puts the recipe on your clipboard as plain text, with the scaled quantities.
 - **Saved tab:** browse your favourites and search them by recipe name or ingredient. Every word you type must match, so `chicken garlic` finds recipes containing both. Open a saved recipe to scale it, open the original page, or delete it.
 
+## Kitchen Agent (v1.2)
+Click **🤖 Agent** in the popup to open a side panel where an agent reads recipes, scales them, converts
+to grams and builds shopping lists with tools, showing every step. See the README at the repository root.
+
 ## AI extraction (v1.1)
 When a page has no recipe markup, or you want a second opinion, click **✨ Extract with AI**.
 - Pick the model in the dropdown: **Gemini Flash** (`gemini-3.8-flash`) or **Claude Haiku** (`claude-haiku-5-5`).
@@ -60,4 +64,7 @@ Saved recipes and API keys stay in your browser (`chrome.storage.local`). Recipe
 | `options.html / .js` | Settings: API keys, model IDs, prices |
 | `bench.html / .js`, `tasks.json` | Benchmark page and the baseline task set |
 | `RESULTS.md` | Model comparison table |
+| `agent.html / agent.css / agent-panel.js` | Kitchen Agent side panel: reasoning chain, log export |
+| `agent.js` | Agent loop with Gemini and Claude tool calling |
+| `tools.js` | The agent's 5 tools and their schemas |
 | `icons/` | Toolbar icons |

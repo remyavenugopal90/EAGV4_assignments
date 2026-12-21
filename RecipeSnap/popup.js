@@ -303,6 +303,12 @@
   modelSelect.addEventListener('change', () => LLM.saveSettings({ activeModel: modelSelect.value }));
   aiRunBtn.addEventListener('click', () => aiExtract());
   $('#ai-settings').addEventListener('click', () => chrome.runtime.openOptionsPage());
+  // sidePanel.open() must run straight from the click, so look up the window id beforehand.
+  let popupWindowId = null;
+  chrome.windows.getCurrent().then((w) => { popupWindowId = w.id; });
+  $('#open-agent').addEventListener('click', () => {
+    chrome.sidePanel.open({ windowId: popupWindowId }).then(() => window.close(), (e) => toast('Could not open the agent: ' + e.message));
+  });
 
   async function readPageText(tab) {
     const [r] = await chrome.scripting.executeScript({

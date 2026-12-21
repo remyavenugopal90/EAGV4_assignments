@@ -1,13 +1,14 @@
 {
   "manifest_version": 3,
   "name": "RecipeSnap",
-  "version": "1.1.0",
-  "description": "Extract recipes in one click, with AI extraction (Gemini Flash or Claude Haiku). Scale servings, save and search favourites.",
+  "version": "1.2.0",
+  "description": "Recipe agent for Chrome: reads recipes, scales them, converts to grams and builds shopping lists with Gemini or Claude.",
   "permissions": [
     "activeTab",
     "scripting",
     "storage",
-    "unlimitedStorage"
+    "unlimitedStorage",
+    "sidePanel"
   ],
   "action": {
     "default_title": "RecipeSnap – extract this recipe",
@@ -37,5 +38,12 @@
     "https://generativelanguage.googleapis.com/*",
     "https://api.anthropic.com/*"
   ],
-  "options_page": "options.html"
+  "options_page": "options.html",
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "side_panel": {
+    "default_path": "agent.html"
+  }
 }
